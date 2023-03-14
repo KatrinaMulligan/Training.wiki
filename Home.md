@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#just-testing)
+
 # Heading 1
 
 Here is my text.
@@ -12,9 +16,9 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-## Heading 2
+## Just testing
 
-
+![](https://github.com/KatrinaMulligan/Training/blob/main/basketball.jpg)
 
 ### Heading 3
 
