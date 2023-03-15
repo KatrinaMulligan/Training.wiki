@@ -24,10 +24,10 @@ Here is my text.
 
 ## Just testing
 
-![](https://github.com/KatrinaMulligan/Training/blob/main/basketball.jpg)
+How to add an image (upload to Code first) - ![](https://github.com/KatrinaMulligan/Training/blob/main/basketball.jpg)
 
 ### Heading 3
 
 Welcome to the Training wiki!
 
-[justatest@mailmail.com](mailto:justatest@mailmail.com)
+How to add email - [justatest@mailmail.com](mailto:justatest@mailmail.com)
