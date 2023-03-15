@@ -1,3 +1,6 @@
+Example of syntax - https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
+Example page - https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/Jordan-Stanchev---Instructor's-Example
+
 # Table of Contents
 1. [My Topic Title](#Heading-1)
 2. [My topic subtitle](#just-testing)
