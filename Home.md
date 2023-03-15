@@ -1,5 +1,7 @@
 Example page - https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
+
 Syntax - https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/topic_syntax_markdown.txt
+
 Example finished page - https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/Jordan-Stanchev---Instructor's-Example
 
 # Table of Contents
