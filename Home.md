@@ -24,7 +24,9 @@ Here is my text.
 
 ## Just testing
 
-How to add an image (upload to Code first) - ![](https://github.com/KatrinaMulligan/Training/blob/main/basketball.jpg)
+How to add an image (upload to Code first)
+
+![](https://github.com/KatrinaMulligan/Training/blob/main/basketball.jpg)
 
 ### Heading 3
 
